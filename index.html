@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BTC agency — বাংলাদেশ লাল কয়েন ক্রয়</title>
+  <style>
+    /* Reset + basic */
+    * {box-sizing: border-box;}
+    body {font-family: "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#222; background:#f7f8fb;}
+    a {color:inherit; text-decoration:none;}
+    header {background: linear-gradient(90deg,#e53935,#ff7043); color:#fff; padding:18px 16px;}
+    .container {max-width:1000px; margin:18px auto; padding:0 16px;}
+    .brand {display:flex; gap:12px; align-items:center;}
+    .logo {
+      width:64px; height:64px; border-radius:10px; background:#fff; display:flex; align-items:center; justify-content:center;
+      box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    }
+    .logo img{max-width:58px; max-height:58px;}
+    h1 {font-size:20px; margin:0; line-height:1.05;}
+    p.lead {margin:6px 0 0; opacity:0.95; font-size:14px;}
+
+    /* Navigation / quick info */
+    .info-grid {display:flex; gap:12px; margin:16px 0; flex-wrap:wrap;}
+    .card {background:#fff; border-radius:10px; padding:12px; flex:1 1 220px; box-shadow:0 2px 6px rgba(0,0,0,0.06);}
+    .card h3{margin:0 0 6px; font-size:15px; color:#111;}
+    .card p{margin:0; font-size:13px; color:#444;}
+
+    /* Main layout */
+    .main {display:grid; grid-template-columns: 1fr; gap:16px;}
+    @media(min-width:900px){ .main {grid-template-columns: 1fr 360px;} }
+
+    /* content */
+    .content {background:#fff; padding:16px; border-radius:10px; box-shadow:0 3px 12px rgba(0,0,0,0.04);}
+    .content h2{margin-top:0; font-size:18px;}
+    .content p{line-height:1.6; color:#333;}
+
+    /* form (right column on wide screens) */
+    .sidebar {background:linear-gradient(180deg,#fff,#fbfbfb); padding:16px; border-radius:10px; box-shadow:0 3px 12px rgba(0,0,0,0.03);}
+    form .form-row {margin-bottom:10px;}
+    label {display:block; font-size:13px; margin-bottom:6px; color:#222;}
+    input[type="text"], input[type="email"], input[type="tel"], textarea, select {
+      width:100%; padding:10px 12px; border:1px solid #ddd; border-radius:8px; font-size:14px;
+      background:#fff;
+    }
+    textarea {min-height:110px; resize:vertical;}
+    .btn {display:inline-flex; gap:8px; align-items:center; justify-content:center; padding:10px 14px; border-radius:8px; border:0; cursor:pointer; font-weight:600;}
+    .btn-primary {background:#4caf50; color:#fff;}
+    .btn-ghost {background:transparent; color:#4caf50; border:1px solid #4caf50;}
+
+    .upload-preview {margin-top:8px; display:flex; gap:8px; align-items:center;}
+    .upload-preview img {width:72px; height:72px; object-fit:cover; border-radius:6px; border:1px solid #ddd;}
+
+    .contact-card {background:#fff; padding:12px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.04); margin-top:14px;}
+    .contact-row {display:flex; gap:8px; align-items:center; font-size:14px;}
+    .contact-row a {color:#0b6623; font-weight:600;}
+
+    footer {text-align:center; padding:18px 8px; color:#666; font-size:13px; margin-top:20px;}
+
+    /* small helper */
+    .muted {color:#666; font-size:13px;}
+    .badge {display:inline-block; background:#ffeb3b; color:#000; padding:3px 8px; border-radius:20px; font-weight:700; font-size:12px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand" aria-label="BTC agency header">
+        <div class="logo" aria-hidden="true">
+          <!-- placeholder logo, replace src with your logo -->
+          <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect rx='10' width='100%' height='100%' fill='%23ffffff'/><text x='50%' y='55%' font-size='24' font-family='Arial' text-anchor='middle' fill='%23e53935'>BTC</text></svg>" alt="BTC logo">
+        </div>
+        <div>
+          <h1>BTC agency</h1>
+          <p class="lead">লক্ষ্য: বাংলাদেশের লাল কয়েন ক্রয় করা — সরকার অনুমোদিত সংস্থা</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <!-- quick info -->
+    <div class="info-grid">
+      <div class="card">
+        <h3>অফিস ঠিকানা</h3>
+        <p>ঢাকা, মগবাজার</p>
+      </div>
+      <div class="card">
+        <h3>অনুমোদিত</h3>
+        <p>আমাদের কম্পানিটি বাংলাদেশ সরকার অনুমোদিত।</p>
+      </div>
+      <div class="card">
+        <h3>মিশন</h3>
+        <p>বাংলাদেশের লাল কয়েন ক্রয় এবং সংরক্ষণে সহায়তা করা।</p>
+      </div>
+    </div>
+
+    <div class="main">
+      <!-- left: content -->
+      <section class="content" aria-labelledby="about-heading">
+        <h2 id="about-heading">কয়েন সম্পর্কে বিস্তারিত</h2>
+        <p>
+          BTC agency বাংলাদেশের লাল কয়েন ক্রয়ের উপর কেন্দ্রিত একটি সংস্থা। এখানে কয়েনের উৎস, যাচাইকরণ প্রক্রিয়া, মূল্যায়ন ও রেজিস্ট্রেশনের তথ্য পাবেন।
+          নিচে সংক্ষিপ্তভাবে কিছু বিষয় দেয়া হল — আপনি চাইলে এখানে আরও বিস্তারিত প্যারাগ্রাফ যোগ করতে পারবেন।
+        </p>
+
+        <h3>কয়েনের উৎস ও যাচাইকরণ</h3>
+        <p class="muted">
+          আমরা শুধুমাত্র সরকারীভাবে স্বীকৃত উৎস থেকে কোইন গ্রহণ করি এবং প্রতিটি কৌয়েন যাচাইয়ের পরই ক্রয় সম্পন্ন করি।
+        </p>
+
+        <h3>ক্রয় প্রক্রিয়া</h3>
+        <ol>
+          <li>প্রথমে ফর্ম পূরণ করুন ও প্রয়োজনীয় ছবি আপলোড করুন।</li>
+          <li>আমাদের টিম মূল্যায়ন করবে এবং আপনাকে যোগাযোগ করা হবে।</li>
+          <li>যাচাই শেষে মূল্য নির্ধারণ করে লেনদেন সম্পন্ন করা হবে।</li>
+        </ol>
+
+        <h3>নিয়মাবলী</h3>
+        <p class="muted">আইনি নথি সম্পন্ন করে রেজিস্ট্রেশন করা আবশ্যক।</p>
+
+        <!-- optional: downloadable brochure (placeholder) -->
+        <p style="margin-top:14px;">
+          <a href="#" class="btn btn-ghost" onclick="alert('ব্রোশিউর ডাউনলোড সক্ষম নয় — আপনার ফাইল যুক্ত করুন'); return false;">ব্রোশিউর (ডাউনলোড)</a>
+        </p>
+      </section>
+
+      <!-- right: form / contact -->
+      <aside class="sidebar" aria-labelledby="form-heading">
+        <h2 id="form-heading" style="margin-top:0; font-size:16px;">যোগাযোগ & আবেদন ফর্ম</h2>
+        <form id="contactForm" onsubmit="submitForm(event)" novalidate>
+          <div class="form-row">
+            <label for="name">নাম</label>
+            <input id="name" name="name" type="text" placeholder="আপনার নাম লিখুন" required>
+          </div>
+
+          <div class="form-row">
+            <label for="email">ইমেইল (যদি থাকে)</label>
+            <input id="email" name="email" type="email" placeholder="example@mail.com">
+          </div>
+
+          <div class="form-row">
+            <label for="phone">ফোন / WhatsApp (মোবাইল নম্বর)</label>
+            <input id="phone" name="phone" type="tel" placeholder="০১৯xxxxxxxx" required>
+          </div>
+
+          <div class="form-row">
+            <label for="address">ঠিকানা (ঐচ্ছিক)</label>
+            <input id="address" name="address" type="text" placeholder="ঢাকা, মগবাজার">
+          </div>
+
+          <div class="form-row">
+            <label for="message">কয়েন সম্পর্কে সংক্ষিপ্ত বিবরণ</label>
+            <textarea id="message" name="message" placeholder="কয়েনের বিবরণ, অবস্থা, মূল্য প্রত্যাশা ইত্যাদি লিখুন..." required></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="image">কয়েন/নথির ছবি আপলোড করুন (JPG/PNG)</label>
+            <input id="image" name="image" type="file" accept="image/*" onchange="previewImage(event)">
+            <div id="preview" class="upload-preview" aria-live="polite"></div>
+          </div>
+
+          <div style="display:flex; gap:8px; align-items:center; margin-top:8px;">
+            <button type="submit" class="btn btn-primary">আবেদন পাঠান</button>
+            <button type="button" class="btn" onclick="resetForm()">ক্লিয়ার</button>
+          </div>
+        </form>
+
+        <div class="contact-card" style="margin-top:12px;">
+          <div><strong>CEO: Rifat ✅</strong></div>
+          <div class="contact-row" style="margin-top:8px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 16.5v3a1.5 1.5 0 0 1-1.5 1.5C9.2 21 3 14.8 3 6.5A1.5 1.5 0 0 1 4.5 5H8" stroke="#0b6623" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <a href="tel:+8801943278746">+880 1943 278746</a>
+          </div>
+
+          <div class="contact-row" style="margin-top:8px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z" stroke="#0b6623" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <a href="https://wa.me/8801943278746" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ করুন</a>
+          </div>
+
+          <div style="margin-top:10px;" class="muted">
+            অফিস: ঢাকা, মগবাজার<br>
+            প্রতিষ্ঠান: বাংলাদেশ সরকার অনুমোদিত
+          </div>
+        </div>
+
+      </aside>
+    </div>
+
+    <footer>
+      © <span id="year"></span> BTC agency — সর্বস্বত্ব সংরক্ষিত
+    </footer>
+  </main>
+
+  <script>
+    // fill year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // image preview
+    function previewImage(e){
+      const preview = document.getElementById('preview');
+      preview.innerHTML = '';
+      const file = e.target.files && e.target.files[0];
+      if(!file) return;
+      if(!file.type.startsWith('image/')) {
+        preview.textContent = 'অনুগ্রহ করে একটি ছবি ফাইল নির্বাচন করুন';
+        return;
+      }
+      const img = document.createElement('img');
+      img.alt = 'আপলোড করা ছবি প্রিভিউ';
+      img.src = URL.createObjectURL(file);
+      preview.appendChild(img);
+    }
+
+    // form submit (demo only)
+    function submitForm(ev){
+      ev.preventDefault();
+      const form = document.getElementById('contactForm');
+      // simple validation
+      const name = form.name.value.trim();
+      const phone = form.phone.value.trim();
+      const message = form.message.value.trim();
+      if(!name || !phone || !message){
+        alert('অনুগ্রহ করে নাম, ফোন ও কোয়েন বিবরণ অংশগুলো পূরণ করুন।');
+        return;
+      }
+
+      // Build form data (you can send this to server via fetch)
+      const fd = new FormData(form);
+      // Demo: show summary
+      let summary = 'আবেদনের সারাংশ:\n\n';
+      summary += 'নাম: ' + fd.get('name') + '\n';
+      summary += 'ফোন: ' + fd.get('phone') + '\n';
+      summary += 'ইমেইল: ' + (fd.get('email') || '-') + '\n';
+      summary += 'বিবরণ: ' + fd.get('message').slice(0,200) + '\n';
+      summary += '\nআপনার আবেদন সফলভাবে জমা হয়েছে (ডেমো)।\nআমরা শীঘ্রই যোগাযোগ করব।';
+      alert(summary);
+
+      // real implementation: send to backend endpoint, e.g.:
+      // fetch('/submit', {method:'POST', body: fd}).then(...)
+
+      form.reset();
+      document.getElementById('preview').innerHTML = '';
+    }
+
+    function resetForm(){
+      document.getElementById('contactForm').reset();
+      document.getElementById('preview').innerHTML = '';
+    }
+  </script>
+</body>
+</html>
